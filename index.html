@@ -20,6 +20,8 @@
   [data-mode=doors] #title{display:block;left:0;right:0;top:calc(22px + env(safe-area-inset-top));text-align:center;color:#fff;text-shadow:0 1px 14px rgba(0,0,0,.75);padding:0 16px;pointer-events:none}
   #title h1{font-size:26px;line-height:1.15;margin-bottom:6px;font-weight:650;letter-spacing:-.01em}
   [data-mode=doors] .pick{display:block}.pick{left:0;top:0}
+  [data-mode=doors] #lobBtn{display:block;left:50%;transform:translateX(-50%);bottom:calc(40px + env(safe-area-inset-bottom))}
+  [data-mode=lobby] #where{display:block}[data-mode=lobby] #name,[data-mode=lobby] .seg button:not(#back){display:none}[data-mode=lobby] #back{font-size:14px;padding:0 14px}[data-mode=lobby] #back::after{content:' Doors'}[data-mode=lobby] #hint.show{opacity:1}[data-mode=lobby] #hint{bottom:calc(50px + env(safe-area-inset-bottom))}
   [data-mode=walk] #where,[data-mode=top] #where{display:block}
   #where{left:10px;top:calc(10px + env(safe-area-inset-top));background:rgba(255,253,249,.94);padding:6px;border-radius:16px;box-shadow:0 1px 8px rgba(20,12,4,.2);max-width:210px}
   .seg{display:flex;gap:4px}.seg button{box-shadow:none;background:transparent;min-height:38px;padding:0 11px;border-radius:10px}.seg button.on{background:#231d17}
@@ -42,13 +44,13 @@
 <canvas id="c" aria-label="3D view of the home. Drag to look around, tap the floor to walk."></canvas>
 <div id="labels"></div>
 <div class="ui" id="title"><h1>Choose your home</h1><p>Tap a door to walk in</p></div>
-<button class="ui pick" id="pickL">Left flat</button><button class="ui pick" id="pickR">Right flat</button>
+<button class="ui" id="lobBtn">See lift and stairs</button><button class="ui pick" id="pickL">Left flat</button><button class="ui pick" id="pickR">Right flat</button>
 <div class="ui" id="where"><div class="seg"><button id="back" aria-label="Back to the main doors">‹</button><button id="sL">Left</button><button id="sR">Right</button></div><div id="name"><b>Drawing Room</b><span></span></div></div>
 <div class="ui" id="tools"><button id="view">Top view</button><button id="tour">Auto tour</button></div>
 <div class="ui" id="joy" aria-label="Move"><i></i></div><canvas class="ui" id="mini" width="76" height="408"></canvas>
 <div class="ui" id="rooms"></div><div class="ui" id="hint">Drag to look. Tap the floor to walk.</div>
 <div id="credit">Made by <a href="https://jasunngrowthsolutions.com" target="_blank" rel="noopener">JASUNN Growth Solutions</a> <a href="credits.txt" target="_blank" rel="noopener">Credits</a></div>
 <div id="load"><p>Opening your home…</p><div id="bar"><i></i></div></div>
-<script src="app.js?v=3"></script>
+<script src="app.js?v=5"></script>
 </body>
 </html>
