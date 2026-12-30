@@ -1,0 +1,8 @@
+3D walkthrough made by JASUNN Growth Solutions, https://jasunngrowthsolutions.com
+
+Third-party assets
+- Potted plant: "Diffuse Transmission Plant", materials (c) 2024 Darmstadt Graphics Group GmbH, by Eric Chadwick, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). Original asset by Rico Cilliers, CC0. Simplified for this project.
+- Flowers: "Glass Vase with Flowers", Khronos glTF Sample Assets, CC0.
+- Outdoor view: "Wide Street 02", Poly Haven, https://polyhaven.com/a/wide_street_02
+- Timber photographs: three.js examples (MIT) and MaterialX (Apache 2.0).
+- three.js (MIT).
